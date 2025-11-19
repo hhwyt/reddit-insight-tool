@@ -5,3 +5,11 @@ This project aims to help Reddit users more easily discover relevant and ongoing
 The app will use Reddit's official API in a read-only manner and will follow all terms, policies, and rate limits. No content will be reposted or stored for redistribution, and no automated posting, voting, or messaging will occur.
 
 More documentation and implementation details will be added as the project evolves.
+
+### Roadmap
+
+- [ ] Initial API authentication
+- [ ] Query a limited set of subreddits
+- [ ] Implement lightweight topic detection
+- [ ] Generate high-level summaries for navigation support
+- [ ] Optional UI for browsing topic history
